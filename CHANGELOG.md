@@ -6,14 +6,14 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ---
 
-## [Unreleased] - 2026-03-14
+## [Unreleased] - as of 2026-03-22
 
 ### Summary
 
-Two performance optimization pull requests are open targeting the game engine's per-frame update loop and UI rendering pipeline. Together, they reduce CPU overhead, garbage collection pressure, and redundant I/O calls across 11 files. No breaking changes are introduced.
+Two performance optimization pull requests have been open since February 28, targeting the game engine's per-frame update loop and UI rendering pipeline. Together, they reduce CPU overhead, garbage collection pressure, and redundant I/O calls across 11 files. No breaking changes are introduced. Review recommended.
 
-- **PR #1** - Optimize performance bottlenecks ([#1](https://github.com/EVESIS111/cocos-template/pull/1))
-- **PR #2** - Optimize codebase performance ([#2](https://github.com/EVESIS111/cocos-template/pull/2))
+- **PR #1** - Optimize performance bottlenecks ([#1](https://github.com/EVESIS111/cocos-template/pull/1)) — open 22 days
+- **PR #2** - Optimize codebase performance ([#2](https://github.com/EVESIS111/cocos-template/pull/2)) — open 22 days
 
 ### Changed
 
@@ -72,4 +72,4 @@ Two performance optimization pull requests are open targeting the game engine's 
 
 ---
 
-*Generated automatically on 2026-03-14 by Tembo daily changelog workflow.*
+*Last updated automatically on 2026-03-22 by Tembo daily changelog workflow.*
