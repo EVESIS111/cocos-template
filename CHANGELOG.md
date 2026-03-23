@@ -6,6 +6,14 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ---
 
+## [Unreleased] - 2026-03-23
+
+### Summary
+
+No new code changes merged since March 14, 2026. Two performance optimization PRs ([#1](https://github.com/EVESIS111/cocos-template/pull/1), [#2](https://github.com/EVESIS111/cocos-template/pull/2)) remain open and awaiting review. See [2026-03-23 changelog](docs/changelogs/2026-03-23.md) for details.
+
+---
+
 ## [Unreleased] - 2026-03-14
 
 ### Summary
@@ -72,4 +80,4 @@ Two performance optimization pull requests are open targeting the game engine's 
 
 ---
 
-*Generated automatically on 2026-03-14 by Tembo daily changelog workflow.*
+*Generated automatically on 2026-03-23 by Tembo daily changelog workflow.*
