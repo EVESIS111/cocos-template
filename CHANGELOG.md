@@ -6,6 +6,25 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ---
 
+## Daily Update - 2026-03-29
+
+### Summary
+
+No new code changes were merged to master this week. Two performance optimization pull requests remain open and awaiting review.
+
+### Open Pull Requests
+
+| PR | Title | Status | Branch |
+|----|-------|--------|--------|
+| [#1](https://github.com/EVESIS111/cocos-template/pull/1) | Optimize performance bottlenecks | Open | `tembo/optimize-performance-bottlenecks` |
+| [#2](https://github.com/EVESIS111/cocos-template/pull/2) | Optimize codebase performance | Open | `tembo/optimize-codebase-performance` |
+
+### Action Items
+
+- **Review needed:** Both PRs target per-frame performance (game loop caching, GC pressure reduction, UI rendering optimizations) across 11 files. No breaking changes. See the [Unreleased] section below for full details.
+
+---
+
 ## [Unreleased] - 2026-03-14
 
 ### Summary
@@ -72,4 +91,4 @@ Two performance optimization pull requests are open targeting the game engine's 
 
 ---
 
-*Generated automatically on 2026-03-14 by Tembo daily changelog workflow.*
+*Generated automatically on 2026-03-29 by Tembo daily changelog workflow.*
