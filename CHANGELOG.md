@@ -6,6 +6,21 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ---
 
+## [Unreleased] - 2026-03-31
+
+### Summary
+
+No new code changes have been merged to master since March 14, 2026. The two performance optimization pull requests remain open and awaiting review — now 31 days old. No breaking changes.
+
+- **PR #1** — Optimize performance bottlenecks ([#1](https://github.com/EVESIS111/cocos-template/pull/1)) — 12 files, game loop & physics caching
+- **PR #2** — Optimize codebase performance ([#2](https://github.com/EVESIS111/cocos-template/pull/2)) — 13 files, UI rendering & WeChat SDK optimizations
+
+### Action Items
+
+- **Review and merge PRs #1 and #2** — These performance optimizations across the game loop, UI rendering, object allocation, and WeChat platform layers have been open for over 30 days. They reduce per-frame CPU cost, GC pressure, and redundant I/O calls with no breaking changes.
+
+---
+
 ## [Unreleased] - 2026-03-14
 
 ### Summary
@@ -72,4 +87,4 @@ Two performance optimization pull requests are open targeting the game engine's 
 
 ---
 
-*Generated automatically on 2026-03-14 by Tembo daily changelog workflow.*
+*Generated automatically on 2026-03-31 by Tembo daily changelog workflow.*
