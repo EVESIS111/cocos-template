@@ -6,6 +6,14 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ---
 
+## [Unreleased] - 2026-06-19
+
+### Summary
+
+No new code changes merged since 2026-03-14. Two performance optimization PRs ([#1](https://github.com/EVESIS111/cocos-template/pull/1), [#2](https://github.com/EVESIS111/cocos-template/pull/2)) remain open after 112 days. See [daily changelog](docs/changelogs/2026-06-19.md) for details and a recommendation to review.
+
+---
+
 ## [Unreleased] - 2026-03-14
 
 ### Summary
