@@ -6,6 +6,36 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ---
 
+## [Unreleased] - 2026-06-30
+
+### Summary
+
+No new code changes have been merged to `master` since January 21, 2025. Two performance optimization PRs (#1 and #2) remain open and unmerged since February 28, 2026 — over 4 months. No breaking changes are introduced by the pending PRs.
+
+### Changed (Pending in PRs #1 & #2)
+
+- **Bullet trajectory caching** — `sin`/`cos` computed once at fire time instead of every frame, reducing per-frame CPU cost. ([PR #1](https://github.com/EVESIS111/cocos-template/pull/1), [PR #2](https://github.com/EVESIS111/cocos-template/pull/2))
+- **Collision detection early exit** — Boundary checks run before expensive bounding-box intersection tests. ([PR #2](https://github.com/EVESIS111/cocos-template/pull/2))
+- **Bullet pool `shift()` → `pop()`** — O(n) re-indexing replaced with O(1) retrieval. ([PR #2](https://github.com/EVESIS111/cocos-template/pull/2))
+- **Conditional mask redraws** — `TheRectMask.drawRadius()` skipped when position unchanged. ([PR #2](https://github.com/EVESIS111/cocos-template/pull/2))
+- **Eliminated per-frame Vec2 allocations** — `TrackFollow` and `VortexFollow` reuse cached objects. ([PR #2](https://github.com/EVESIS111/cocos-template/pull/2))
+- **Cached component lookups** — Leaderboard items, Graphics components, Rect objects cached at init. ([PR #2](https://github.com/EVESIS111/cocos-template/pull/2))
+- **Leaderboard `forEach` → `for` loop** — Better runtime performance in WeChat subdomain. ([PR #2](https://github.com/EVESIS111/cocos-template/pull/2))
+- **Reused video ad instances** — Default `videoAd` kept alive instead of recreated. ([PR #2](https://github.com/EVESIS111/cocos-template/pull/2))
+- **Deduplicated `localStorage` reads** — Single `getItem()` call instead of two. ([PR #2](https://github.com/EVESIS111/cocos-template/pull/2))
+- **Cached SDK version** — `wx.getSystemInfoSync()` called once and cached. ([PR #2](https://github.com/EVESIS111/cocos-template/pull/2))
+
+### Removed (Pending in PRs #1 & #2)
+
+- Cleaned up commented-out debug logging and dead code across `launch.js`, `Main.ts`.
+
+### Action Items
+
+- **PRs #1 and #2 need review and merging** — Open for 4+ months, no breaking changes.
+- **Changelog PRs #3–#16 need review** — Documentation-only updates accumulated without merging.
+
+---
+
 ## [Unreleased] - 2026-03-14
 
 ### Summary
