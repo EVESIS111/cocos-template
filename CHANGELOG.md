@@ -6,6 +6,22 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ---
 
+## [Daily Update] - 2026-07-04
+
+### Summary
+
+No new code changes since the last changelog. Two performance optimization PRs ([#1](https://github.com/EVESIS111/cocos-template/pull/1), [#2](https://github.com/EVESIS111/cocos-template/pull/2)) remain open for ~126 days. 16 changelog-related PRs also remain unmerged.
+
+**No breaking changes. No user action required.**
+
+### Action Items
+
+- **Review and merge PR #2** — Comprehensive performance optimizations across 13 files (cached component lookups, eliminated redundant allocations, optimized data access patterns).
+- **Close duplicate PR #1** — Overlaps significantly with PR #2.
+- **Clean up changelog PRs (#3–#17)** — Stale entries superseded by newer changelogs.
+
+---
+
 ## [Unreleased] - 2026-03-14
 
 ### Summary
