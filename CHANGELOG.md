@@ -6,6 +6,25 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ---
 
+## [Unreleased] - 2026-07-07
+
+### Summary
+
+No new code changes have been merged to `master` since the last changelog (July 4, 2026). The repository's main branch remains inactive — the last substantive code commit was a README update on January 21, 2025.
+
+Two performance optimization PRs (#1 and #2) remain open for **490+ days** without review. 17 changelog documentation PRs are accumulating without being merged.
+
+- **PR #1** - Optimize performance bottlenecks ([#1](https://github.com/EVESIS111/cocos-template/pull/1)) — open since Feb 28, 2026
+- **PR #2** - Optimize codebase performance ([#2](https://github.com/EVESIS111/cocos-template/pull/2)) — open since Feb 28, 2026
+
+### Action Items
+
+1. **Merge PRs #1 and #2** — Performance optimizations with no breaking changes, open 490+ days.
+2. **Review and batch-merge changelog PRs (#3–#19)** — 17 documentation-only PRs creating clutter.
+3. **Consolidate duplicate changelog PRs** — Several dates have duplicate entries (e.g., #13 and #14 for June 19).
+
+---
+
 ## [Unreleased] - 2026-03-14
 
 ### Summary
